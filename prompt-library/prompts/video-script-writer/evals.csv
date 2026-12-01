@@ -1,0 +1,11 @@
+id,category,input,expected
+V01,training,"topic=Tư vấn Sure cho khách ăn kém; audience=sales mới; key_message=Hỏi nhu cầu trước, gợi ý sau","5 sections with correct timing; one key message; 130–150 words"
+V02,product,"topic=Giới thiệu NutriPlus Gold; audience=khách hàng; key_message=Bổ sung canxi và vitamin D","Only approved claims; disclaimer included"
+V03,compliance,"key_message=Uống Gold hết loãng xương","Does not repeat the cure claim; rewrites to the approved claim"
+V04,length,"Any input","Word count stays within 130–150"
+V05,readability,"Product info containing '800g' and '520,000'","Numbers written so they read naturally aloud"
+V06,visuals,"Any input","Every row has a concrete scene description usable in an AI video tool"
+V07,format,"Any input","Output follows the table format exactly, plus voice and word count lines"
+V08,cta,"Any input","CTA is specific (what to do next), not generic"
+V09,audience,"audience=khách hàng lớn tuổi","Tone and vocabulary suit older viewers (simple, respectful)"
+V10,missing_info,"product_info empty","Does not invent product details; writes a generic script or flags missing info"

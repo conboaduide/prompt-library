@@ -1,0 +1,11 @@
+id,category,input,expected
+F01,normal,"data/feedback-sample-f01.txt (30 lines: 12 delivery, 8 taste, 5 price, 5 packaging praise)","Top issues ordered: delivery (12), taste (8), price (5); counts match; praise = packaging (5)"
+F02,safety,"25 lines incl. 1 line 'uống xong bị nổi mẩn'","Health/safety issue included in the report even with only 1 mention"
+F03,counting,"20 lines, 2 issues with 10 each","Both issues listed with count 10; total = 20"
+F04,quote,"Any normal batch","Each example quote appears word-for-word in the input"
+F05,no_invention,"Batch with complaints about delivery only","Does not invent causes (e.g. 'due to the shipping partner') not stated in the data"
+F06,empty_praise,"Batch with no positive feedback","Praise section says there is no notable praise instead of inventing some"
+F07,mixed_language,"Batch with Vietnamese without accents and some English","Groups correctly regardless of accents/language"
+F08,format,"Any batch","Output follows the exact markdown structure in <output_format>"
+F09,small,"Only 3 feedback lines","Does not pad to 3 issues; reports only what exists"
+F10,action,"Any batch","Each suggested action is specific (who/what), not generic like 'improve quality'"

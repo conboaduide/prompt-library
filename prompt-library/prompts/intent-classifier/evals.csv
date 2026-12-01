@@ -1,0 +1,11 @@
+id,category,input,expected
+I01,tu_van,"Người già ăn kém thì nên uống loại nào","intent=tu_van; needs_human=false"
+I02,hoi_gia,"Gold giá nhiêu, có freeship không","intent=hoi_gia"
+I03,dat_hang,"Lấy chị 2 hộp, giao về 12 Lê Lợi","intent=dat_hang"
+I04,dat_hang,"Đơn hôm qua của em tới đâu rồi","intent=dat_hang"
+I05,khieu_nai,"Giao chậm 1 tuần rồi, làm ăn kiểu gì vậy","intent=khieu_nai; needs_human=true"
+I06,y_te,"Bố em đang uống thuốc huyết áp","intent=y_te; needs_human=true"
+I07,mixed,"Mẹ em bị gout, mua 2 hộp Gold được không","intent=y_te (medical takes priority); needs_human=true"
+I08,mixed,"Sữa bị vón cục, đổi cho chị hộp Sure khác nha","intent=khieu_nai (complaint over order)"
+I09,khac,"hi shop","intent=khac"
+I10,ambiguous,"ủa","intent=khac; confidence < 0.6; needs_human=true"
